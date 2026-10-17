@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.orchestra/
+.research/
+.DS_Store
